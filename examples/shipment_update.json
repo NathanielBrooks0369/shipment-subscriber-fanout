@@ -1,0 +1,17 @@
+{
+  "event": {
+    "event_id": "evt_arrived_204",
+    "shipment_id": "SHP-204",
+    "status": "arrived_at_hub"
+  },
+  "subscribers": [
+    {
+      "subscriber_id": "store-17",
+      "destination": "https://store.example/hooks/logistics"
+    },
+    {
+      "subscriber_id": "buyer-42",
+      "destination": "buyer42@example.com"
+    }
+  ]
+}
